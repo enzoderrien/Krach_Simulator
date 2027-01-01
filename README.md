@@ -1,1 +1,0 @@
-# Krach_Simulator
